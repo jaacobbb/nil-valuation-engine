@@ -81,26 +81,11 @@ Open http://localhost:3000. The dev server forwards `/predict` to the back end.
 
 ## API
 
-`POST /predict/qb`
+- `POST /predict/qb` takes the nine QB features plus `nil_budget`.
+- `POST /predict/wr` takes the ten WR features plus `nil_budget`.
+- `GET /health` returns `{"status": "ok"}`.
 
-```json
-{
-  "completion_percent": 66.1,
-  "ypa": 7.4,
-  "avg_depth_of_target": 8.9,
-  "avg_time_to_throw": 2.7,
-  "btt_rate": 4.5,
-  "twp_rate": 2.8,
-  "grades_pass": 82.0,
-  "drop_rate": 5.5,
-  "pressure_to_sack_rate": 17.0,
-  "nil_budget": 10000000
-}
-```
-
-Response fields: `cap_percent`, `recommended_nil`, `nil_budget`, `percentile_tier`.
-
-`POST /predict/wr` takes the ten WR features plus `nil_budget`. `GET /health` returns `{"status": "ok"}`.
+Both predict routes return `cap_percent`, `recommended_nil`, `nil_budget` and `percentile_tier`.
 
 ## Repo layout
 
