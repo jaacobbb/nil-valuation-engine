@@ -4,9 +4,6 @@ Prices college quarterbacks and wide receivers for NIL (Name, Image, and Likenes
 
 Built for Stanford Football with two teammates and the program's head of technology.
 
-**Live demo:** https://nil-valuation-engine.vercel.app
-
-![App screenshot](docs/screenshot.png)
 
 ## How it works
 
